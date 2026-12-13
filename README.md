@@ -4,7 +4,7 @@ Using Apache Spark to explore historical Olympic Games data and to group athlete
 
 > Big Data Processing · BSc in Data Science, ISCTE · 2025/26
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote the analysis code: data preparation in PySpark, PCA and clustering.
 
 ## What we did
 1. **Data preparation in PySpark:** duplicates, data types, missing values; checks on athletes who competed in summer and winter Games or in several sports.
