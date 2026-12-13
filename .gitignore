@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.DS_Store
+# raw data is too large for GitHub
+data/raw/
